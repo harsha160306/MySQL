@@ -1,0 +1,40 @@
+->constraints:
+1.NOT NULL
+2.UNIQUE
+3.PRIMARY KEY
+4.FOREIGN KEY
+5.CHECK
+6.DEFAULT
+
+Create table:
+create table employee(id int primary key auto_increment, name varchar(100) not null, age int check(age >=25 && age <=35), salary decimal(8,2) default 25000.0, company varchar(100) default 'CODEGAN');
+
+->inserting values in constraints: 
+insert into employee(id,name,age)values(244,'Harsha',35);
+insert into employee(name,age)values('jashu',20);
+insert into employee(name,age)values('jashu',27);
+
+->adding a new column in the table:
+alter table employee add column email varchar(100) after name unique;
+
+->modifying a column in the table:
+alter table employee modify column email varchar(100) unique;
+
+insert into employee(name)values('sravan');
+
+->to delete a table:
+drop table employee;
+
+create table employee(id int primary key auto_increment, name varchar(100) not null, email varchar(100) not null unique, age int check(age >=25 && age <=35), salary decimal(8,2) default 25000.0, company varchar(100) default 'CODEGAN');
+
+insert into employee(name)values('Harsha');
+insert into employee(name, email)values('Harsha', 'harsha@gmail.com');
+insert into employee(name, email,age)values('Harsha', 'harsha@gmail.com',28 );
+insert into employee(name, email, age)values('jashu', 'jashu@gmail.com',28 );
+
+multi:
+insert into employee(name, email, age)values
+('sravan', 'sravan@gmail.com',29 ),
+('raju', 'raju@gmail.com',32),
+('shankar', 'shankar@gmail.com',30),
+('rama', 'rama@gmail.com',35);

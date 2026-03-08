@@ -1,0 +1,47 @@
+->create:
+create database cg;
+     or
+create database if not exists cg;
+
+
+->Drop:
+drop database cg;
+     or
+drop database if exists cg;
+
+->enter into db:
+use cg;
+
+->create table:
+create table Students(id int, name varchar(100), dept ENUM('CSE','IT','ECE','EEE'), gender ENUM('Male', 'Female', 'Other'), cgpa decimal(4,2), skills SET('Java', 'MySQL', 'Python', 'React'), join_date TIMESTAMP);
+
+->table structure:
+desc Students;
+
+->single insert data:
+insert into Students(id, name, dept, gender, cgpa, skills ,join_date)Values(244,'Harsha Vardhan', 'IT', 'Male', 8.00, ('Java,React,MySQL'), now());
+insert into Students(id, name, dept, gender, skills ,join_date)Values(227,'Jashwanth kumar', 'CSE', 'Male', ('React,MySQL'), now());
+
+                                              (or)
+
+insert into Students values(243,'sravan', 'IT', 'Male', 7.68, ('Python,React,MySQL'), now());
+
+->multiple insert data:
+insert into Students values
+(206,'raju', 'IT', 'Male', 6.87, ('Python,MySQL'), now()),
+(224,'rama', 'IT', 'Male', 7.90, ('Java,React'), now()),
+(225,'venky', 'IT', 'Male', 8.01, ('Python,React,MySQL'), now()),
+(247,'hari', 'IT', 'Male', 7.91, ('Python,React'), now());
+
+
+
+->select data:
+select * from Students;
+select * from Students where dept='CSE';
+select * from Students where id=244;
+select name from Students;
+select id,name,dept from Students;
+
+->to delete a table:
+drop table employee;
+

@@ -1,0 +1,156 @@
+CREATE DATABASE limitoff;
+USE limitoff;
+
+CREATE TABLE employee (
+    Id INT PRIMARY KEY,
+    Name VARCHAR(45) NOT NULL,
+    Department VARCHAR(45) NOT NULL,
+    Salary FLOAT NOT NULL,
+    Gender VARCHAR(45) NOT NULL,
+    Age INT NOT NULL,
+    City VARCHAR(45) NOT NULL
+);
+
+INSERT INTO employee VALUES (1, 'Rachel', 'IT', 149171.06, 'Female', 44, 'Hyderabad');
+INSERT INTO employee VALUES (2, 'Victor', 'Finance', 188895.71, 'Female', 53, 'Hyderabad');
+INSERT INTO employee VALUES (3, 'Grace', 'Finance', 55063.99, 'Female', 28, 'Delhi');
+INSERT INTO employee VALUES (4, 'Hannah', 'HR', 176764.89, 'Male', 31, 'Hyderabad');
+INSERT INTO employee VALUES (5, 'Frank', 'Marketing', 25698.5, 'Male', 37, 'Delhi');
+INSERT INTO employee VALUES (6, 'Nate', 'Finance', 181282.0, 'Female', 33, 'Bangalore');
+INSERT INTO employee VALUES (7, 'Uma', 'Finance', 184890.14, 'Female', 37, 'Delhi');
+INSERT INTO employee VALUES (8, 'Karen', 'Marketing', 189872.44, 'Female', 41, 'Chennai');
+INSERT INTO employee VALUES (9, 'Bob', 'IT', 59331.57, 'Male', 51, 'Kolkata');
+INSERT INTO employee VALUES (10, 'Victor', 'Sales', 100447.23, 'Male', 25, 'Chennai');
+INSERT INTO employee VALUES (11, 'Paul', 'Sales', 115699.67, 'Female', 56, 'Delhi');
+INSERT INTO employee VALUES (12, 'Uma', 'Finance', 156753.76, 'Female', 58, 'Chennai');
+INSERT INTO employee VALUES (13, 'Leo', 'Marketing', 169735.4, 'Male', 47, 'Delhi');
+INSERT INTO employee VALUES (14, 'Leo', 'Sales', 168739.23, 'Male', 41, 'Chennai');
+INSERT INTO employee VALUES (15, 'Mona', 'Marketing', 140858.29, 'Male', 45, 'Delhi');
+INSERT INTO employee VALUES (16, 'Yara', 'Marketing', 178264.6, 'Female', 26, 'Hyderabad');
+INSERT INTO employee VALUES (17, 'Paul', 'HR', 179228.23, 'Female', 53, 'Chennai');
+INSERT INTO employee VALUES (18, 'Sam', 'Finance', 156289.36, 'Male', 59, 'Kolkata');
+INSERT INTO employee VALUES (19, 'Nate', 'Marketing', 166699.19, 'Male', 30, 'Delhi');
+INSERT INTO employee VALUES (20, 'Hannah', 'Marketing', 139576.79, 'Female', 45, 'Chennai');
+INSERT INTO employee VALUES (21, 'Bob', 'Marketing', 170325.86, 'Female', 39, 'Kolkata');
+INSERT INTO employee VALUES (22, 'Aarav', 'IT', 125600.50, 'Male', 29, 'Bangalore');
+INSERT INTO employee VALUES (23, 'Diya', 'Finance', 142300.75, 'Female', 34, 'Hyderabad');
+INSERT INTO employee VALUES (24, 'Rohan', 'Sales', 98765.40, 'Male', 27, 'Delhi');
+INSERT INTO employee VALUES (25, 'Sneha', 'HR', 87654.90, 'Female', 31, 'Chennai');
+INSERT INTO employee VALUES (26, 'Karan', 'Marketing', 154320.60, 'Male', 38, 'Kolkata');
+INSERT INTO employee VALUES (27, 'Isha', 'IT', 132450.10, 'Female', 26, 'Hyderabad');
+INSERT INTO employee VALUES (28, 'Arjun', 'Finance', 165780.45, 'Male', 42, 'Bangalore');
+INSERT INTO employee VALUES (29, 'Meera', 'Sales', 110230.80, 'Female', 33, 'Delhi');
+INSERT INTO employee VALUES (30, 'Vikram', 'HR', 95000.00, 'Male', 36, 'Chennai');
+INSERT INTO employee VALUES (31, 'Ananya', 'Marketing', 172340.25, 'Female', 40, 'Hyderabad');
+INSERT INTO employee VALUES (32, 'Rahul', 'IT', 143210.65, 'Male', 28, 'Kolkata');
+INSERT INTO employee VALUES (33, 'Priya', 'Finance', 158900.90, 'Female', 37, 'Delhi');
+INSERT INTO employee VALUES (34, 'Sanjay', 'Sales', 104560.35, 'Male', 32, 'Chennai');
+INSERT INTO employee VALUES (35, 'Neha', 'HR', 89000.50, 'Female', 30, 'Bangalore');
+INSERT INTO employee VALUES (36, 'Aditya', 'Marketing', 162780.75, 'Male', 44, 'Hyderabad');
+INSERT INTO employee VALUES (37, 'Pooja', 'IT', 138900.20, 'Female', 29, 'Delhi');
+INSERT INTO employee VALUES (38, 'Ritesh', 'Finance', 174500.55, 'Male', 46, 'Kolkata');
+INSERT INTO employee VALUES (39, 'Kavya', 'Sales', 112340.60, 'Female', 35, 'Chennai');
+INSERT INTO employee VALUES (40, 'Manoj', 'HR', 92000.80, 'Male', 39, 'Hyderabad');
+INSERT INTO employee VALUES (41, 'Tanya', 'Marketing', 180450.90, 'Female', 41, 'Bangalore');
+INSERT INTO employee VALUES (42, 'Nikhil', 'IT', 147890.30, 'Male', 27, 'Delhi');
+INSERT INTO employee VALUES (43, 'Swati', 'Finance', 159870.40, 'Female', 38, 'Chennai');
+INSERT INTO employee VALUES (44, 'Harsh', 'Sales', 118900.00, 'Male', 31, 'Kolkata');
+INSERT INTO employee VALUES (45, 'Divya', 'HR', 90560.70, 'Female', 34, 'Hyderabad');
+INSERT INTO employee VALUES (46, 'Amit', 'Marketing', 168340.50, 'Male', 45, 'Delhi');
+INSERT INTO employee VALUES (47, 'Riya', 'IT', 136780.60, 'Female', 28, 'Chennai');
+INSERT INTO employee VALUES (48, 'Varun', 'Finance', 176890.10, 'Male', 43, 'Bangalore');
+INSERT INTO employee VALUES (49, 'Shreya', 'Sales', 109870.45, 'Female', 36, 'Hyderabad');
+INSERT INTO employee VALUES (50, 'Deepak', 'HR', 93000.20, 'Male', 40, 'Delhi');
+INSERT INTO employee VALUES (51, 'Aisha', 'Marketing', 182300.75, 'Female', 42, 'Chennai');
+INSERT INTO employee VALUES (52, 'Gaurav', 'IT', 149560.85, 'Male', 30, 'Kolkata');
+INSERT INTO employee VALUES (53, 'Lavanya', 'Finance', 161230.95, 'Female', 37, 'Hyderabad');
+INSERT INTO employee VALUES (54, 'Rakesh', 'Sales', 120450.60, 'Male', 33, 'Bangalore');
+INSERT INTO employee VALUES (55, 'Sonia', 'HR', 91560.40, 'Female', 29, 'Delhi');
+INSERT INTO employee VALUES (56, 'Krishna', 'Marketing', 173450.20, 'Male', 44, 'Chennai');
+INSERT INTO employee VALUES (57, 'Anjali', 'IT', 140230.90, 'Female', 26, 'Hyderabad');
+INSERT INTO employee VALUES (58, 'Mohit', 'Finance', 169870.35, 'Male', 41, 'Kolkata');
+INSERT INTO employee VALUES (59, 'Bhavana', 'Sales', 115670.80, 'Female', 32, 'Delhi');
+INSERT INTO employee VALUES (60, 'Rohit', 'HR', 98000.00, 'Male', 35, 'Bangalore');
+
+1.write an SQL query to retrieve the top 5 highest-paid employees from the employee table.
+Ans: select * from employee  order by salary DESC LIMIT 5;
+
+2.write an SQL query to retrieve the details of the 5 lowest-paid employees from the employee table.
+Ans: select * from employee order by salary LIMIT 5;
+     select * from employee order by salary ASC LIMIT 5;
+
+3.write an SQL query to find the highest-paid employee from city of 'Hyderabad'.
+Ans: select * from employee where city ='Hyderabad' order by salary DESC LIMIT 1;
+
+4.write an SQL query to find the lowest-paid employee from city of 'Chennai'.
+Ans: select * from employee where city ='Chennai' order by salary LIMIT 1;
+
+5.write an SQL query to retrieve the details of the highest-paid male employee from the employee table.
+Ans: select * from employee where gender='Male' order by salary DESC LIMIT 1;
+ 
+6.write an SQL query to retrieve the details of the lowest-paid male employee from the employee table.
+Ans: select * from employee where gender='Male' order by salary LIMIT 1;
+
+7.write an SQL query to retrieve the details of the highest-paid female employee from the employee table.
+Ans: select * from employee where gender='Female' order by salary DESC LIMIT 1;
+
+8.write an SQL query to retrieve the details of the lowest-paid female employee from the employee table.
+Ans: select * from employee where gender='Female' order by salary LIMIT 1;
+
+9.write a query to display the details of the highest-paid male employee from 'Hyderabad'.
+Ans: select * from employee where city ='Hyderabad' AND gender='Male' order by salary DESC LIMIT 1;
+
+10.write a query to display the details of the highest-paid female employee from 'Hyderabad'.
+Ans: select * from employee where city ='Hyderabad' AND gender='Female' order by salary DESC LIMIT 1;
+
+11.write a query to display the details of the lowest-paid male employee from 'Hyderabad'.
+Ans: select * from employee where city ='Hyderabad' AND gender='Male' order by salary LIMIT 1;
+
+12.write a query to display the details of the lowest-paid female employee from 'Hyderabad'.
+Ans: select * from employee where city ='Hyderabad' AND gender='Female' order by salary LIMIT 1;
+
+13.write a query to display employee records 10 at a time using pagination logic, without any specific order. Use the LIMIT and OFFSET clauses to fetch each page of records.
+Ans: 
+select * from employee LIMIT 10 OFFSET 0;--->page 1    (1-10)
+select * from employee LIMIT 10 OFFSET 10;--->page 2   (11-20)
+select * from employee LIMIT 10 OFFSET 20;--->page 3   (21-30)
+select * from employee LIMIT 10 OFFSET 30;--->page 4   (31-40)
+select * from employee LIMIT 10 OFFSET 40;--->page 5   (41-50)
+select * from employee LIMIT 10 OFFSET 50;--->page 6   (51-60)
+
+14.write a query to display employee records in increasing order of salary,10 records at a time,using pagination logic.
+Ans:
+select * from employee order by salary LIMIT 10 OFFSET 0;--->page 1    (1-10)
+select * from employee order by salary LIMIT 10 OFFSET 10;--->page 2   (11-20)
+select * from employee order by salary LIMIT 10 OFFSET 20;--->page 3   (21-30)
+select * from employee order by salary LIMIT 10 OFFSET 30;--->page 4   (31-40)
+select * from employee order by salary LIMIT 10 OFFSET 40;--->page 5   (41-50)
+select * from employee order by salary LIMIT 10 OFFSET 50;--->page 6   (51-60)
+
+15.write a query to display employee records in decreasing order of salary,10 records at a time, using pagination logic.
+Ans:
+select * from employee order by salary DESC LIMIT 10 OFFSET 0;--->page 1    (1-10)
+select * from employee order by salary DESC LIMIT 10 OFFSET 10;--->page 2   (11-20)
+select * from employee order by salary DESC LIMIT 10 OFFSET 20;--->page 3   (21-30)
+select * from employee order by salary DESC LIMIT 10 OFFSET 30;--->page 4   (31-40)
+select * from employee order by salary DESC LIMIT 10 OFFSET 40;--->page 5   (41-50)
+select * from employee order by salary DESC LIMIT 10 OFFSET 50;--->page 6   (51-60)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

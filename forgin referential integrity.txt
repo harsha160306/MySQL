@@ -1,0 +1,36 @@
+create database fk;
+
+use fk;
+
+create table department(id int primary key auto_increment, name varchar(250) not null);
+
+create table trainer(id int primary key auto_increment, name varchar(250) not null, dept_id int, foreign key(dept_id) references department (id) ON DELETE CASCADE ON UPDATE CASCADE);
+
+insert into department(name) values('java'),('python'),('Aptitude'),('soft skills');
+
+insert into trainer(name) values(' Dinesh'),('Gowtham'), ('Harsha'), ('Jashu'), ('Prasad'), ('shanker'), ('Hari'), ('raju');
+
+update department set id=101 where id=1;
+update department set id=102 where id=2;
+update department set id=103 where id=3;
+update department set id=104 where id=4;
+
+update trainer set dept_id= 103 where id=1;
+update trainer set dept_id= 104 where id=3;
+update trainer set dept_id= 101 where id=4;
+update trainer set dept_id= 101 where id=5;
+update trainer set dept_id= 102 where id=7;
+update trainer set dept_id= 102 where id=8;
+
+->update, delete operations are possible.
+update department set id = 501 where id = 101; 
+update department set id = 502 where id = 102; 
+update department set id = 503 where id = 103;
+update department set id = 504 where id = 104;
+delete from department where id = 501;
+
+insert into department(name) values('HR'), ('Finance');
+
+update trainer set dept_id= 506 where id=2;
+update trainer set dept_id= 505 where id=6;
+

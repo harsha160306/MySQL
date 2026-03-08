@@ -1,0 +1,30 @@
+create database fk;
+
+use fk;
+
+create table department(id int primary key auto_increment, name varchar(250) not null);
+
+create table trainer(id int primary key auto_increment, name varchar(250) not null, dept_id int, foreign key(dept_id) references department (id));
+
+insert into department(name) values('java'),('python'),('Aptitude'),('soft skills');
+
+insert into trainer(name) values(' Dinesh'),('Gowtham'), ('Harsha'), ('Jashu'), ('Prasad'), ('shanker'), ('Hari'), ('raju');
+
+update department set id=101 where id=1;
+update department set id=102 where id=2;
+update department set id=103 where id=3;
+update department set id=104 where id=4;
+
+update trainer set dept_id= 103 where id=1;
+update trainer set dept_id= 104 where id=3;
+update trainer set dept_id= 101 where id=4;
+update trainer set dept_id= 101 where id=5;
+update trainer set dept_id= 102 where id=7;
+update trainer set dept_id= 102 where id=8;
+
+-> After link to foreign key update, delete, drop Operations ---->Not possible because of referential integrity.
+
+insert into department(name) values('HR'), ('Finance');
+
+update trainer set dept_id= 106 where id=2;
+update trainer set dept_id= 105 where id=6;

@@ -1,0 +1,22 @@
+create database m2m;
+use m2m;
+
+create table student(id int primary key auto_increment, name varchar(250) not null);
+
+create table course(id int primary key auto_increment, name varchar(250) not null);
+
+create table enrollment(course_id int, student_id int, primary key(course_id, student_id),foreign key(course_id)references course(id) ON DELETE CASCADE ON UPDATE CASCADE,foreign key(student_id)references student(id) ON DELETE CASCADE ON UPDATE CASCADE);
+
+insert into course(id,name) values(111,'JAVA');
+insert into course(name) values('PYTHON'),('APTITUDE'),('MY SQL'),('SOFTSKILLS');
+
+insert into student(id,name) values(1111,'Gowtham');
+insert into student(name) values('Raju'),('Hari'),('venky'),('shiva'),('Shankar'),('Rohith');
+
+insert into enrollment values(111,1111),(114,1111),(115,1111);
+insert into enrollment values(113,1112),(115,1112);
+insert into enrollment values(111,1113),(112,1113),(113,1113),(114,1113),(115,1113);
+
+update course set id=999 where id=111;
+
+delete from student where id=1112;

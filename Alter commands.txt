@@ -1,0 +1,56 @@
+Add a column at the end of the table.
+Ans: alter table employee add column id int;
+
+Add multiple column at the end of the table.
+Ans: alter table employee add column email varchar(250), add column salary decimal(8,2);
+
+Add a column at specific position of the table.
+Ans: alter table employee add column address text first;
+     alter table employee add column dept varchar(100) after email;
+
+Add a column at the first position of the table.
+Ans: alter table employee add column address text first;
+
+Change position of a column in the table.
+Ans: alter table employee modify column name varchar(100) after id;
+     alter table employee modify column address text after dept;
+
+Rename column name in the table.
+Ans: alter table employee rename column id to emp_id;
+
+Add primary key.
+Ans: alter table employee add primary key(emp_id);
+
+Drop primary key.
+Ans: alter table employee drop primary key;
+
+Modify constraints of the columns.
+Ans: alter table employee modify column name varchar(100) not null;
+     alter table employee modify column email varchar(150) unique not null;
+     alter table employee modify column dept ENUM('IT','HR','DEV','FIN') not null;
+     alter table employee modify column address text not null;
+
+Set default values.
+Ans: alter table employee modify column salary decimal(8,2) default 25000.00;  
+     alter table employee alter column salary SET DEFAULT 35000.00;
+
+Drop default values.
+Ans: alter table employee modify column salary decimal(8,2);
+     alter table employee alter column salary DROP DEFAULT;
+
+Drop column.
+Ans: alter table employee drop column address;
+
+RENAME table.
+Ans: rename table employee to employees;
+
+Drop table.
+Ans: drop table employees;
+
+
+
+     
+
+
+
+

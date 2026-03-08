@@ -1,0 +1,93 @@
+create database joins;
+use joins;
+
+create table student (id int primary key auto_increment, name varchar(256) not null);
+
+create table mess (id int primary key auto_increment, type ENUM('HOSTEL','DAY Scholar') not null, s_id int, foreign key(s_id) references student(id) ON UPDATE CASCADE ON DELETE CASCADE);
+
+create table sports (id int primary key auto_increment, games SET('Cricket', 'Hockey', 'Tennis') not null, s_id int, foreign key(s_id) references student(id) ON UPDATE CASCADE ON DELETE CASCADE);
+
+insert into student values(111,'Gowtham');
+insert into student (name) values('Hari'),('Karthik'),('Raj Shekar'),('sravanthi'),('Priya'),('Amulya'),('Jaswanth'),('Shankar'),('Sravan'),('Raj kumar'),('Venky'),('Ramaraju');
+
+
+insert into mess values(511,'Hostel',112);
+insert into mess (type,s_id) values('Day Scholar',114);
+insert into mess (type,s_id) values('Hostel',117);
+insert into mess (type,s_id) values('Hostel',118);
+insert into mess (type,s_id) values('Day Scholar',121);
+insert into mess (type,s_id) values('Day Scholar',122);
+
+
+insert into sports values(911,('Cricket'),111);
+insert into sports (games,s_id) values(('Cricket,Tennis'),113);
+insert into sports (games,s_id) values(('Cricket,Tennis,Hockey'),115);
+insert into sports (games,s_id) values(('Cricket,Tennis,Hockey'),116);
+insert into sports (games,s_id) values(('Tennis,Hockey'),117);
+insert into sports (games,s_id) values(('Tennis,Hockey'),118);
+insert into sports (games,s_id) values(('Tennis,Hockey'),119);
+insert into sports (games,s_id) values(('Tennis'),120);
+insert into sports (games,s_id) values(('Hockey'),121);
+insert into sports (games,s_id) values(('Tennis,Hockey'),122);
+
+Inner join:
+select * from mess JOIN sports ON mess.s_id = sports.s_id;
+select * from mess INNER JOIN sports ON mess.s_id = sports.s_id;
+
+LEFT JOIN:
+select * from mess LEFT JOIN sports ON mess.s_id = sports.s_id;
+select * from mess LEFT OUTER JOIN sports ON mess.s_id = sports.s_id;
+
+RIGHT JOIN:
+select * from mess RIGHT JOIN sports ON mess.s_id = sports.s_id;
+select * from mess RIGHT OUTER JOIN sports ON mess.s_id = sports.s_id;
+
+
+LEFT Exclusive JOIN:
+select * from mess LEFT JOIN sports ON mess.s_id = sports.s_id where sports.s_id is NULL;
+select * from mess LEFT OUTER JOIN sports ON mess.s_id = sports.s_id where sports.s_id is NULL;
+
+
+RIGHT Exclusive JOIN:
+select * from mess RIGHT JOIN sports ON mess.s_id = sports.s_id where mess.s_id is NULL;
+select * from mess RIGHT OUTER JOIN sports ON mess.s_id = sports.s_id where mess.s_id is NULL;
+
+Exclusive JOIN:
+select * from mess LEFT JOIN sports ON mess.s_id = sports.s_id where sports.s_id is NULL
+union
+select * from mess RIGHT JOIN sports ON mess.s_id = sports.s_id where mess.s_id is NULL;
+
+
+Self Join:
+create table codegnan(id int primary key auto_increment, name varchar(100) not null, manager_id int);
+
+insert into codegnan(id,name) values(101,'sairam');
+insert into codegnan(name) values('sai');
+
+insert into codegnan(name,manager_id) values('raju',101);
+insert into codegnan(name,manager_id) values('Anans',103);
+insert into codegnan(name,manager_id) values('Lavanya',103);
+insert into codegnan(name,manager_id) values('pooja',102);
+insert into codegnan(name,manager_id) values('Anusha',102);
+insert into codegnan(name,manager_id) values('Ambica',102);
+
+
+"select * from codegnan as A JOIN codegnan as B ON A.manager_id=B.id;"
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

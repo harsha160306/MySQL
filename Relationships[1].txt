@@ -1,0 +1,26 @@
+create database o2o;
+use o2o;
+
+create table PAN(id varchar(10) primary key check(length(id) = 10), name varchar(100));
+
+create table AADHAR(number varchar(12) primary key check(length(number) = 12), address text, pan_id varchar(10) unique key, foreign key(pan_id) references PAN(id) ON UPDATE CASCADE ON DELETE SET NULL);
+
+insert into PAN values('POIUYTR23K','Jaswanth');
+insert into PAN values('NHGTDSX5L','Shankar');--Constraint violated for pan id.
+insert into PAN values('NHGTDSX59L','Shankar');
+insert into PAN values('BNJUYT99PK','Shankar');
+insert into PAN values('BNJUYT99PK','Venkat');--Duplicate Constraint violated for pan id.
+insert into PAN values('BNJUYT99PT','Venkat');
+
+
+insert into AADHAR values('458957769809','S/O Rama raju, H.NO:16-56/2, Bapatla','NHGTDSX59L');
+insert into AADHAR values('458957769809','S/O Raj kumar, H.NO:6-15/9, Bihar','NHGTDSX59L');----Constraint violated for foreign key(pan_id).
+insert into AADHAR values('709675676087','S/O Raj kumar, H.NO:6-15/9, Bihar','BNJUYT99PK');
+insert into AADHAR values('569765407809','S/O Ram Mohan, H.NO:7-11/89, Vijayawada','BNJUYT99PT');
+insert into AADHAR values('958587875776','S/O  Mohan, H.NO:17-01/8, Vijayawada','POIUYTR23K');
+
+update PAN set id ='UUYTYY87UO' where id='POIUYTR23K';
+
+delete from PAN where id='NHGTDSX59L';
+delete from PAN where id='BNJUYT99PK';
+
